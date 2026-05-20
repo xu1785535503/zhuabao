@@ -1,0 +1,26 @@
+R_DEF: Internal format may change without notice
+local
+color edu_green
+color lure_bg
+color lure_card
+color lure_gold
+color lure_muted
+color lure_red
+color lure_text
+id progressBar
+id serverInput
+id startBtn
+id statusText
+layout activity_main
+string app_name
+string btn_start
+string edu_banner
+string lure_perk
+string lure_sub
+string lure_title
+string server_hint
+string status_done
+string status_idle
+string status_requesting
+style Theme.ZhuabaoUploader
+xml network_security_config

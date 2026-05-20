@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>采集数据后台</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main class="card admin-card">
+    <div class="admin-header">
+      <div>
+        <h1>采集数据后台</h1>
+        <p class="subtitle">安全教育演示后台 · 密码与 ADMIN_PASSWORD 一致。查看用户被诱导授权后实际上传的数据。</p>
+      </div>
+      <div class="actions">
+        <button type="button" id="refreshBtn" class="btn secondary">刷新</button>
+      </div>
+    </div>
+
+    <div class="stats" id="stats"></div>
+
+    <section id="list" class="submission-list">
+      <p class="empty">加载中…</p>
+    </section>
+  </main>
+
+  <script src="config.js"></script>
+  <script src="api.js"></script>
+  <script src="admin.js"></script>
+</body>
+</html>

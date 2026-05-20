@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="lure_bg">#1a0505</color>
+    <color name="lure_card">#2d1212</color>
+    <color name="lure_red">#dc2626</color>
+    <color name="lure_gold">#fbbf24</color>
+    <color name="lure_text">#fef2f2</color>
+    <color name="lure_muted">#fca5a5</color>
+    <color name="edu_green">#4ade80</color>
+</resources>

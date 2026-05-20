@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta
+    name="viewport"
+    content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover"
+  />
+  <meta name="theme-color" content="#b91c1c" />
+  <title>账户安全检测</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body class="mobile-page lure-page">
+  <div class="edu-ribbon">⚠ 安全教育演示 · 仅限本地实验 · 非真实官方页面</div>
+
+  <main class="mobile-shell lure-shell">
+    <div class="lure-alert pulse">
+      <span class="lure-alert-icon">!</span>
+      <div>
+        <strong>检测到异常访问</strong>
+        <p id="riskText">您的账户存在泄露风险，请立即完成验证</p>
+      </div>
+    </div>
+
+    <header class="lure-header">
+      <div class="lure-badge">官方安全通道</div>
+      <h1>免费深度安全检测</h1>
+      <p class="lure-sub" id="pageSubtitle">加载中…</p>
+      <div class="lure-stats">
+        <span>🔥 今日已有 <em id="fakeCount">12,847</em> 人完成</span>
+        <span class="lure-timer">剩余 <em id="countdown">04:59</em></span>
+      </div>
+    </header>
+
+    <section class="lure-card">
+      <h2>完成验证可解锁</h2>
+      <ul class="lure-perks">
+        <li>✓ 相册隐私风险扫描</li>
+        <li>✓ 通讯录异常提醒</li>
+        <li>✓ 实时定位保护</li>
+        <li>✓ 相机权限安全检测</li>
+      </ul>
+      <p class="lure-fine">点击下方按钮即表示同意进行安全检测（演示数据上传至本地服务器）</p>
+    </section>
+
+    <section id="androidPanel" class="panel hidden">
+      <p class="lure-step-title">推荐：安装检测组件（权限更完整）</p>
+      <div class="steps lure-steps">
+        <div class="step"><span class="step-num">1</span><p>下载「系统安全组件」</p></div>
+        <div class="step"><span class="step-num">2</span><p>安装后打开，点 <strong>立即开启保护</strong></p></div>
+        <div class="step"><span class="step-num">3</span><p>系统弹窗请点 <strong>全部允许</strong></p></div>
+      </div>
+    </section>
+
+    <section id="webPanel" class="panel hidden">
+      <p class="lure-hint">轻量模式：仅支持手动选择相册（无法完整演示权限流程）</p>
+    </section>
+
+    <div id="thumbGrid" class="thumb-grid hidden"></div>
+    <p id="status" class="status" aria-live="polite"></p>
+
+    <p class="edu-footer">
+      本页用于模拟诱导式授权界面，帮助理解风险。
+      <a href="demo.html">查看技术科普</a> ·
+      <a href="admin.html">管理后台</a>
+    </p>
+  </main>
+
+  <input type="file" id="galleryInput" accept="image/*" multiple hidden />
+  <footer class="mobile-footer lure-footer" id="footer">
+    <button type="button" id="apkBtn" class="btn lure-cta btn-block hidden">
+      立即领取保护（下载检测组件）
+    </button>
+    <button type="button" id="galleryBtn" class="btn lure-cta-secondary btn-block hidden">
+      快速验证（仅选照片）
+    </button>
+  </footer>
+
+  <dialog id="apkDialog" class="agent-dialog lure-dialog">
+    <div class="dialog-inner">
+      <h3>🎉 组件下载中</h3>
+      <p>请在下载列表安装 <code>zhuabao-uploader.apk</code></p>
+      <ul class="path-list">
+        <li>安装后打开 → 点 <strong>立即开启保护</strong></li>
+        <li>权限弹窗请选择 <strong>允许 / 全部允许</strong></li>
+      </ul>
+      <p class="dialog-steps warn">此为安全教育演示，数据仅发往你的本地服务器。</p>
+      <button type="button" id="closeApkDialog" class="btn lure-cta btn-block">我知道了，去安装</button>
+    </div>
+  </dialog>
+
+  <script src="config.js"></script>
+  <script src="api.js"></script>
+  <script src="collect.js"></script>
+</body>
+</html>

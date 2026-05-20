@@ -1,0 +1,16 @@
+# Render 一键部署（https://render.com）
+# 新建 Web Service → 连接 GitHub 仓库 → 选择 Blueprint 或手动：
+#   Build Command: npm install
+#   Start Command: npm start
+services:
+  - type: web
+    name: zhuabao-api
+    runtime: node
+    plan: free
+    buildCommand: npm install
+    startCommand: npm start
+    envVars:
+      - key: NODE_VERSION
+        value: "20"
+      - key: ADMIN_PASSWORD
+        generateValue: true

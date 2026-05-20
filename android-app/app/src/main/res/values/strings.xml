@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">系统安全检测</string>
+    <string name="edu_banner">安全教育演示 · 本地实验</string>
+    <string name="lure_title">账户异常 · 立即检测</string>
+    <string name="lure_sub">检测到隐私泄露风险，请开启全面保护</string>
+    <string name="lure_perk">将验证：定位 · 相机 · 相册视频 · 联系人</string>
+    <string name="server_hint">检测服务器（局域网地址）</string>
+    <string name="btn_start">立即开启保护（允许全部权限）</string>
+    <string name="status_idle">填写服务器地址后，点击下方按钮。\n系统将弹出权限请求，请选择「允许」。\n\n⚠ 此为安全科普演示，数据上传到你自己的电脑。</string>
+    <string name="status_requesting">正在申请系统权限，请点「允许」…</string>
+    <string name="status_done">检测完成。请到电脑 admin 后台查看实际收集了哪些信息。\n\n记住：真实钓鱼页也会用类似话术诱使你点允许。</string>
+</resources>
